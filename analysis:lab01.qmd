@@ -1,0 +1,16 @@
+---
+title: "Lab 01 — Starter"
+format: html
+execute:
+  echo: true
+  warning: true
+  message: true
+---
+
+# Tidyverse smoke test
+
+```{r}
+library(tidyverse)
+tibble(x = 1:5, y = x^2) |>
+  ggplot(aes(x, y)) + geom_line()
+
